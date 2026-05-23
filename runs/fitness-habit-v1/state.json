@@ -1,0 +1,269 @@
+{
+  "artifacts": {
+    "brief": {
+      "sections": {
+        "Audience": "\u65b0\u624b\u5065\u8eab\u7528\u6237",
+        "Constraints": [
+          "\u9700\u8981\u7528\u6237\u6d41\u7a0b\u3001\u7ebf\u6846\u8bf4\u660e\u548c\u9a8c\u8bc1\u8ba1\u5212"
+        ],
+        "Problem": "\u4e3a\u65b0\u624b\u5065\u8eab\u7528\u6237\u8bbe\u8ba1\u4e00\u6b3e\u4e60\u60ef\u517b\u6210 App\uff0c\u9700\u8981\u7528\u6237\u6d41\u7a0b\u3001\u7ebf\u6846\u8bf4\u660e\u548c\u9a8c\u8bc1\u8ba1\u5212",
+        "Success": [
+          "Users can reach the core outcome with a clear first path.",
+          "The concept exposes assumptions before high-fidelity design work.",
+          "The design package is reviewable by product, design, and engineering."
+        ]
+      },
+      "summary": "Brief for \u4e60\u60ef\u517b\u6210 framed around \u65b0\u624b\u5065\u8eab\u7528\u6237.",
+      "task_id": "brief",
+      "title": "Frame product brief"
+    },
+    "concept": {
+      "sections": {
+        "Feature Set": [
+          "Goal-focused start surface.",
+          "Guided primary workflow with visible progress.",
+          "Review surface summarizing output, rationale, and next steps.",
+          "One explicit primary workflow with entry, progress, success, and recovery states."
+        ],
+        "Principles": [
+          "Make the first useful action obvious.",
+          "Keep decisions close to the evidence needed to make them.",
+          "Expose recovery paths without overwhelming the happy path."
+        ],
+        "Tradeoffs": [
+          "Guidance improves completion but reduces open-ended exploration.",
+          "A focused MVP improves validation speed but delays secondary workflows."
+        ]
+      },
+      "summary": "Concept direction and design principles selected.",
+      "task_id": "concept",
+      "title": "Shape design concept"
+    },
+    "flow": {
+      "sections": {
+        "Entry": [
+          "User arrives with a goal or selects a known template.",
+          "System captures only information required to begin."
+        ],
+        "Exit": [
+          "Success state: outcome produced and shareable.",
+          "Recovery state: missing input, error, or uncertainty has a clear next action."
+        ],
+        "Steps": [
+          "Confirm goal and constraints.",
+          "Present the next best action.",
+          "Collect task data with inline validation.",
+          "Show progress and allow review before commitment.",
+          "Deliver the result with follow-up actions."
+        ]
+      },
+      "summary": "Primary flow mapped from entry to success and recovery.",
+      "task_id": "flow",
+      "title": "Map task flow"
+    },
+    "requirements": {
+      "sections": {
+        "Must Have": [
+          "One explicit primary workflow with entry, progress, success, and recovery states.",
+          "Information hierarchy aligned to user decisions.",
+          "Reviewable deliverables: User flow, Validation plan, Wireframe spec."
+        ],
+        "Non Goals": [
+          "Pixel-perfect visual design before the workflow is validated.",
+          "Every edge-case feature in the first concept pass."
+        ],
+        "Should Have": [
+          "Accessible defaults and keyboard-safe interactions.",
+          "Traceable rationale for product scope decisions.",
+          "Analytics hooks for key conversion and hesitation points."
+        ]
+      },
+      "summary": "Requirements prioritized for concept design.",
+      "task_id": "requirements",
+      "title": "Derive requirements"
+    },
+    "research": {
+      "sections": {
+        "Assumptions": [
+          "\u65b0\u624b\u5065\u8eab\u7528\u6237 need a shorter path from intent to first useful outcome.",
+          "Current alternatives create friction through ambiguity, repetition, or missing trust cues.",
+          "The highest-value workflow can be represented as one primary journey plus recovery states."
+        ],
+        "Research Questions": [
+          "What triggers the user to start this workflow?",
+          "Which information must be visible before the user commits?",
+          "Where do users abandon, hesitate, or ask for help today?"
+        ],
+        "Risks": [
+          "Designing from internal assumptions without field evidence.",
+          "Expanding scope before the core journey is proven.",
+          "Missing accessibility, privacy, or operational edge cases."
+        ]
+      },
+      "summary": "Discovery hypotheses and research questions prepared.",
+      "task_id": "research",
+      "title": "Synthesize discovery hypotheses"
+    },
+    "users": {
+      "sections": {
+        "Jobs": [
+          "Understand whether the product fits the immediate situation.",
+          "Move through the main workflow without losing context.",
+          "Recover from missing data, errors, or uncertainty."
+        ],
+        "Pain Points": [
+          "Unclear next step.",
+          "Too much information before the user knows what matters.",
+          "Weak feedback after a meaningful action."
+        ],
+        "Personas": [
+          {
+            "context": "\u65b0\u624b\u5065\u8eab\u7528\u6237",
+            "name": "Primary operator",
+            "need": "Complete the central task with confidence and low cognitive load."
+          },
+          {
+            "context": "Checks output quality, status, or exceptions.",
+            "name": "Reviewer or collaborator",
+            "need": "See rationale, progress, and next action quickly."
+          }
+        ]
+      },
+      "summary": "Primary and collaborative user jobs defined.",
+      "task_id": "users",
+      "title": "Define user model"
+    },
+    "validation": {
+      "sections": {
+        "Metrics": [
+          "Time to first useful outcome.",
+          "Primary-flow completion rate.",
+          "Critical usability issue count.",
+          "Confidence rating after review."
+        ],
+        "Open Questions": [
+          "Which assumptions require customer evidence before implementation?",
+          "Which secondary workflow deserves the next design pass?",
+          "What operational or policy checks must be designed into the handoff?"
+        ],
+        "Scenarios": [
+          "A first-time user completes the main workflow from an incomplete brief.",
+          "A user corrects a validation error without restarting.",
+          "A reviewer understands the output and identifies the next decision."
+        ]
+      },
+      "summary": "Validation plan prepared for the concept package.",
+      "task_id": "validation",
+      "title": "Create validation plan"
+    },
+    "wireframe": {
+      "sections": {
+        "Interactions": [
+          "Flow step 1: Confirm goal and constraints.",
+          "Flow step 2: Present the next best action.",
+          "Flow step 3: Collect task data with inline validation.",
+          "Flow step 4: Show progress and allow review before commitment.",
+          "Flow step 5: Deliver the result with follow-up actions."
+        ],
+        "Screens": [
+          {
+            "modules": [
+              "Goal input",
+              "Template chooser",
+              "Constraint summary"
+            ],
+            "name": "Start"
+          },
+          {
+            "modules": [
+              "Progress rail",
+              "Focused task panel",
+              "Context sidebar"
+            ],
+            "name": "Workflow"
+          },
+          {
+            "modules": [
+              "Outcome summary",
+              "Rationale",
+              "Edit and share actions"
+            ],
+            "name": "Review"
+          }
+        ],
+        "States": [
+          "Empty, loading, valid input, validation error, interrupted run, completed run."
+        ]
+      },
+      "summary": "Wireframe-level screen and state specification drafted.",
+      "task_id": "wireframe",
+      "title": "Draft wireframe specification"
+    }
+  },
+  "final_markdown": "# \u4e60\u60ef\u517b\u6210 Product Design Package\n\n## Goal\n\u4e3a\u65b0\u624b\u5065\u8eab\u7528\u6237\u8bbe\u8ba1\u4e00\u6b3e\u4e60\u60ef\u517b\u6210 App\uff0c\u9700\u8981\u7528\u6237\u6d41\u7a0b\u3001\u7ebf\u6846\u8bf4\u660e\u548c\u9a8c\u8bc1\u8ba1\u5212\n\n## Audience\n\u65b0\u624b\u5065\u8eab\u7528\u6237\n\n## Execution Summary\n- Frame product brief: completed after 1 attempt(s)\n- Synthesize discovery hypotheses: completed after 1 attempt(s)\n- Define user model: completed after 1 attempt(s)\n- Derive requirements: completed after 1 attempt(s)\n- Shape design concept: completed after 1 attempt(s)\n- Map task flow: completed after 1 attempt(s)\n- Draft wireframe specification: completed after 1 attempt(s)\n- Create validation plan: completed after 1 attempt(s)\n\n## Frame product brief\nBrief for \u4e60\u60ef\u517b\u6210 framed around \u65b0\u624b\u5065\u8eab\u7528\u6237.\n\n### Problem\n\u4e3a\u65b0\u624b\u5065\u8eab\u7528\u6237\u8bbe\u8ba1\u4e00\u6b3e\u4e60\u60ef\u517b\u6210 App\uff0c\u9700\u8981\u7528\u6237\u6d41\u7a0b\u3001\u7ebf\u6846\u8bf4\u660e\u548c\u9a8c\u8bc1\u8ba1\u5212\n\n### Audience\n\u65b0\u624b\u5065\u8eab\u7528\u6237\n\n### Constraints\n- \u9700\u8981\u7528\u6237\u6d41\u7a0b\u3001\u7ebf\u6846\u8bf4\u660e\u548c\u9a8c\u8bc1\u8ba1\u5212\n\n### Success\n- Users can reach the core outcome with a clear first path.\n- The concept exposes assumptions before high-fidelity design work.\n- The design package is reviewable by product, design, and engineering.\n\n## Synthesize discovery hypotheses\nDiscovery hypotheses and research questions prepared.\n\n### Assumptions\n- \u65b0\u624b\u5065\u8eab\u7528\u6237 need a shorter path from intent to first useful outcome.\n- Current alternatives create friction through ambiguity, repetition, or missing trust cues.\n- The highest-value workflow can be represented as one primary journey plus recovery states.\n\n### Research Questions\n- What triggers the user to start this workflow?\n- Which information must be visible before the user commits?\n- Where do users abandon, hesitate, or ask for help today?\n\n### Risks\n- Designing from internal assumptions without field evidence.\n- Expanding scope before the core journey is proven.\n- Missing accessibility, privacy, or operational edge cases.\n\n## Define user model\nPrimary and collaborative user jobs defined.\n\n### Personas\n```json\n[\n  {\n    \"name\": \"Primary operator\",\n    \"context\": \"\u65b0\u624b\u5065\u8eab\u7528\u6237\",\n    \"need\": \"Complete the central task with confidence and low cognitive load.\"\n  },\n  {\n    \"name\": \"Reviewer or collaborator\",\n    \"context\": \"Checks output quality, status, or exceptions.\",\n    \"need\": \"See rationale, progress, and next action quickly.\"\n  }\n]\n```\n\n### Jobs\n- Understand whether the product fits the immediate situation.\n- Move through the main workflow without losing context.\n- Recover from missing data, errors, or uncertainty.\n\n### Pain Points\n- Unclear next step.\n- Too much information before the user knows what matters.\n- Weak feedback after a meaningful action.\n\n## Derive requirements\nRequirements prioritized for concept design.\n\n### Must Have\n- One explicit primary workflow with entry, progress, success, and recovery states.\n- Information hierarchy aligned to user decisions.\n- Reviewable deliverables: User flow, Validation plan, Wireframe spec.\n\n### Should Have\n- Accessible defaults and keyboard-safe interactions.\n- Traceable rationale for product scope decisions.\n- Analytics hooks for key conversion and hesitation points.\n\n### Non Goals\n- Pixel-perfect visual design before the workflow is validated.\n- Every edge-case feature in the first concept pass.\n\n## Shape design concept\nConcept direction and design principles selected.\n\n### Principles\n- Make the first useful action obvious.\n- Keep decisions close to the evidence needed to make them.\n- Expose recovery paths without overwhelming the happy path.\n\n### Feature Set\n- Goal-focused start surface.\n- Guided primary workflow with visible progress.\n- Review surface summarizing output, rationale, and next steps.\n- One explicit primary workflow with entry, progress, success, and recovery states.\n\n### Tradeoffs\n- Guidance improves completion but reduces open-ended exploration.\n- A focused MVP improves validation speed but delays secondary workflows.\n\n## Map task flow\nPrimary flow mapped from entry to success and recovery.\n\n### Entry\n- User arrives with a goal or selects a known template.\n- System captures only information required to begin.\n\n### Steps\n- Confirm goal and constraints.\n- Present the next best action.\n- Collect task data with inline validation.\n- Show progress and allow review before commitment.\n- Deliver the result with follow-up actions.\n\n### Exit\n- Success state: outcome produced and shareable.\n- Recovery state: missing input, error, or uncertainty has a clear next action.\n\n## Draft wireframe specification\nWireframe-level screen and state specification drafted.\n\n### Screens\n```json\n[\n  {\n    \"name\": \"Start\",\n    \"modules\": [\n      \"Goal input\",\n      \"Template chooser\",\n      \"Constraint summary\"\n    ]\n  },\n  {\n    \"name\": \"Workflow\",\n    \"modules\": [\n      \"Progress rail\",\n      \"Focused task panel\",\n      \"Context sidebar\"\n    ]\n  },\n  {\n    \"name\": \"Review\",\n    \"modules\": [\n      \"Outcome summary\",\n      \"Rationale\",\n      \"Edit and share actions\"\n    ]\n  }\n]\n```\n\n### States\n- Empty, loading, valid input, validation error, interrupted run, completed run.\n\n### Interactions\n- Flow step 1: Confirm goal and constraints.\n- Flow step 2: Present the next best action.\n- Flow step 3: Collect task data with inline validation.\n- Flow step 4: Show progress and allow review before commitment.\n- Flow step 5: Deliver the result with follow-up actions.\n\n## Create validation plan\nValidation plan prepared for the concept package.\n\n### Scenarios\n- A first-time user completes the main workflow from an incomplete brief.\n- A user corrects a validation error without restarting.\n- A reviewer understands the output and identifies the next decision.\n\n### Metrics\n- Time to first useful outcome.\n- Primary-flow completion rate.\n- Critical usability issue count.\n- Confidence rating after review.\n\n### Open Questions\n- Which assumptions require customer evidence before implementation?\n- Which secondary workflow deserves the next design pass?\n- What operational or policy checks must be designed into the handoff?\n",
+  "goal": {
+    "audience": "\u65b0\u624b\u5065\u8eab\u7528\u6237",
+    "constraints": [
+      "\u9700\u8981\u7528\u6237\u6d41\u7a0b\u3001\u7ebf\u6846\u8bf4\u660e\u548c\u9a8c\u8bc1\u8ba1\u5212"
+    ],
+    "objective": "\u4e3a\u65b0\u624b\u5065\u8eab\u7528\u6237\u8bbe\u8ba1\u4e00\u6b3e\u4e60\u60ef\u517b\u6210 App\uff0c\u9700\u8981\u7528\u6237\u6d41\u7a0b\u3001\u7ebf\u6846\u8bf4\u660e\u548c\u9a8c\u8bc1\u8ba1\u5212",
+    "product_name": "\u4e60\u60ef\u517b\u6210",
+    "raw": "\u4e3a\u65b0\u624b\u5065\u8eab\u7528\u6237\u8bbe\u8ba1\u4e00\u6b3e\u4e60\u60ef\u517b\u6210 App\uff0c\u9700\u8981\u7528\u6237\u6d41\u7a0b\u3001\u7ebf\u6846\u8bf4\u660e\u548c\u9a8c\u8bc1\u8ba1\u5212",
+    "requested_artifacts": [
+      "User flow",
+      "Validation plan",
+      "Wireframe spec"
+    ]
+  },
+  "records": {
+    "brief": {
+      "attempts": 1,
+      "last_error": null,
+      "status": "completed",
+      "task_id": "brief"
+    },
+    "concept": {
+      "attempts": 1,
+      "last_error": null,
+      "status": "completed",
+      "task_id": "concept"
+    },
+    "flow": {
+      "attempts": 1,
+      "last_error": null,
+      "status": "completed",
+      "task_id": "flow"
+    },
+    "requirements": {
+      "attempts": 1,
+      "last_error": null,
+      "status": "completed",
+      "task_id": "requirements"
+    },
+    "research": {
+      "attempts": 1,
+      "last_error": null,
+      "status": "completed",
+      "task_id": "research"
+    },
+    "users": {
+      "attempts": 1,
+      "last_error": null,
+      "status": "completed",
+      "task_id": "users"
+    },
+    "validation": {
+      "attempts": 1,
+      "last_error": null,
+      "status": "completed",
+      "task_id": "validation"
+    },
+    "wireframe": {
+      "attempts": 1,
+      "last_error": null,
+      "status": "completed",
+      "task_id": "wireframe"
+    }
+  },
+  "run_id": "fitness-habit-v1"
+}
